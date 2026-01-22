@@ -1,0 +1,5 @@
+{
+  "name": "3D Book Cover Generator",
+  "description": "An application that transforms a 2D flat book cover image into a 3D image with thickness, a subtle shadow, and a white background using the Gemini API.",
+  "requestFramePermissions": []
+}
